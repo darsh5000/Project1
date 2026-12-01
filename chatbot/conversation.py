@@ -1,4 +1,5 @@
 """Multi-turn conversation history."""
+from __future__ import annotations
 from .bedrock_client import BedrockChat
 from .errors import ChatError
 

@@ -1,4 +1,5 @@
 """Command-line chat interface."""
+from __future__ import annotations
 from .bedrock_client import BedrockChat
 from .config import load_config
 from .conversation import Conversation

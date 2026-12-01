@@ -4,6 +4,7 @@ To swap foundation models, either pass --model / set BEDROCK_MODEL_ID, or add an
 entry to MODELS. Any model that supports the Bedrock Converse API works, since
 Converse uses one request format for all providers.
 """
+from __future__ import annotations
 import os
 from dataclasses import dataclass
 

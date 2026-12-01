@@ -1,4 +1,5 @@
 """Translate Bedrock/botocore failures into friendly, typed errors."""
+from __future__ import annotations
 from botocore.exceptions import (BotoCoreError, ClientError, NoCredentialsError,
                                  EndpointConnectionError)
 

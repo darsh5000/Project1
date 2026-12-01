@@ -1,4 +1,5 @@
 """Simple web UI (standard library only). One conversation per browser session."""
+from __future__ import annotations
 import json
 import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
